@@ -1,0 +1,7 @@
+{
+  "countdown_seconds": 3,
+  "char_interval": 0.001,
+  "preserve_newlines": true,
+  "hotkey_enabled": true,
+  "code_speed_mode": "turbo"
+}
